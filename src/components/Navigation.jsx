@@ -8,10 +8,14 @@ function Navigation() {
         Home
       </Link>
 
+      <Link to="/survey">
+        Survey
+      </Link>
+
       <Link to="/explore">
         Explore
       </Link>
-
+      {/*
       <Link to="/add">
         Add Observation
       </Link>
@@ -23,9 +27,13 @@ function Navigation() {
       <Link to="/map">
         Map
       </Link>
-
+      */}
       <Link to="/tracking">
         Tracker Map
+      </Link>
+
+      <Link to="/results">
+        Results
       </Link>
 
       <Link to="/about">

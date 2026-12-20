@@ -1,15 +1,44 @@
+import { Link } from 'react-router-dom'
+
 function Home() {
+
   return (
-    <div>
-      <h1>🌿 Biodiversity Explorer</h1>
+    <main className="page">
 
-      <h2>Discover Nature Around You</h2>
+      <section className="hero">
 
-      <p>
-        Explore and document biodiversity
-        in our community.
-      </p>
-    </div>
+        <h1>
+          🌿 BioScout
+        </h1>
+
+        <h2>
+          Biodiversity Survey Assistant
+        </h2>
+
+        <p>
+          Discover, document, and understand
+          biodiversity around you.
+        </p>
+
+        <div className="hero-buttons">
+
+          <Link to="/survey">
+            <button className="primary-button">
+              Start Survey
+            </button>
+          </Link>
+
+          <Link to="/explore">
+            <button className="primary-button">
+              Explore Species
+            </button>
+          </Link>
+
+        </div>
+
+      </section>
+
+    </main>
   )
 }
 
