@@ -34,6 +34,12 @@ function Home() {
             </button>
           </Link>
 
+          <Link to="/tracking">
+            <button className="primary-button">
+              Species Coverage Survey
+            </button>
+          </Link>
+
         </div>
 
       </section>
